@@ -1,0 +1,23 @@
+# Changelog — nicoleacardoza.com
+
+A plain-English log of updates to the site. The authoritative technical record is the
+git commit history (`git log`, or the "commits" tab on GitHub) — this file is the
+readable summary. Newest entries on top.
+
+## 2026-07-23 — v1.0 · Launch
+- Rebuilt the site from scratch to replace the old Squarespace page.
+- Brand identity: **Forum** display type, vermilion (#E5432A) accent, monospaced labels, stark white layout.
+- Sections: hero, press strip, impact stats, about, ventures (Reclamation Ventures, Anti-Racism Daily, Yoga Foster, Banned Books Book Club), speaking, contact, and a branded 404 page.
+- Contact wired to `hello@reclamation.ventures`; newsletter linked to the Beehiiv "Reimagined" signup.
+- Production hardening: SEO + Open Graph/Twitter meta, `sitemap.xml`, `robots.txt`, favicon, responsive mobile nav, accessibility (skip link, keyboard focus states), reduced-motion support.
+- Photo slots wired for drop-in images (awaiting final photography).
+- Deployed to GitHub Pages at `https://reclamationventures.github.io/nicoleacardoza-site/`.
+
+## Pending
+- Add final photography (hero, portrait, four ventures, on-stage, social-share `og.jpg`).
+- Cut over the custom domain `nicoleacardoza.com` (add DNS records + re-enable CNAME).
+
+<!-- Template for future entries:
+## YYYY-MM-DD — vX.Y · Short title
+- What changed and why.
+-->
