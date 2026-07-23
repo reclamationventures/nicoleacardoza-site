@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nicole Cardoza — Founder, Speaker, Author, Magician</title>
+<link rel='icon' href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='12' fill='%23E5432A'/%3E%3Ctext x='50' y='72' font-family='Georgia,serif' font-size='68' fill='white' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<meta name="description" content="Nicole Cardoza is a founder, speaker, author, and magician working at the intersection of equity, wellness, and possibility. Forbes 30 Under 30.">
+<meta name="author" content="Nicole Cardoza">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="canonical" href="https://nicoleacardoza.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nicoleacardoza.com/">
+<meta property="og:title" content="Nicole Cardoza — Founder, Speaker, Author, Magician">
+<meta property="og:description" content="Reimagining how we live, work, and stay well. Founder of Reclamation Ventures and Anti-Racism Daily.">
+<meta property="og:image" content="https://nicoleacardoza.com/images/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nicole Cardoza — Founder, Speaker, Author, Magician">
+<meta name="twitter:description" content="Reimagining how we live, work, and stay well.">
+<meta name="twitter:image" content="https://nicoleacardoza.com/images/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#161412;--paper:#FFFFFF;--white:#FFFFFF;--muted:#726E66;--line:#E7E4DE;
+    --accent:#E5432A;--accentText:#FF6A4D;
+    --disp:'Forum',serif;--mono:'Space Mono',monospace;--dw:400;--dt:.03em;--dl:1.0;--rad:2px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3,h4,.disp{font-family:var(--disp);font-weight:var(--dw);line-height:var(--dl);letter-spacing:var(--dt);text-transform:uppercase}
+  a{color:inherit}
+  .wrap{max-width:1300px;margin:0 auto;padding:0 clamp(20px,4vw,52px)}
+  section{padding:clamp(68px,9vw,132px) 0}
+  .mono{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+  .ph{position:relative;overflow:hidden;background:linear-gradient(135deg,#EEEBE4,#E1DED5 60%,#EEEBE4);border-radius:var(--rad)}
+  .ph::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 80% at 20% 10%, rgba(255,255,255,.5), transparent 50%)}
+  .ph::after{content:attr(data-label);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:500;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#A7A295}
+
+  nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  nav .inner{display:flex;justify-content:space-between;align-items:center;padding:14px clamp(20px,4vw,52px)}
+  nav .brand{font-family:var(--disp);font-weight:400;font-size:20px;letter-spacing:.03em;text-transform:uppercase}
+  nav .brand b{color:var(--accent)}
+  nav ul{display:flex;gap:12px;list-style:none;align-items:center}
+  nav ul li a.lnk{font-family:var(--mono);text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:0 10px;transition:color .2s}
+  nav ul li a.lnk:hover{color:var(--ink)}
+  nav .cta{background:var(--ink);color:var(--paper);padding:11px 18px;border-radius:var(--rad);text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;transition:background .2s;white-space:nowrap}
+  nav .cta:hover{background:var(--accent)}
+  @media(max-width:800px){
+    nav .inner{flex-wrap:wrap;justify-content:center;gap:10px;text-align:center}
+    nav .brand{width:100%}
+    nav ul{width:100%;justify-content:center;gap:4px}
+    nav ul li a.lnk{font-size:11px;padding:0 9px}
+  }
+  /* keyboard focus + skip link */
+  a:focus-visible,.btn:focus-visible,.cta:focus-visible{outline:2.5px solid var(--accent);outline-offset:3px;border-radius:2px}
+  .skip{position:absolute;left:-9999px;top:8px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:2px;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none}
+  .skip:focus{left:12px}
+
+  .hero{padding:clamp(38px,5vw,64px) 0 0}
+  .hero .mono{display:block;margin-bottom:20px}
+  .hero h1{font-size:clamp(58px,14.5vw,210px);font-weight:var(--dw)}
+  .hero h1 .l2{display:block;}
+  .hero .sub{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin:26px 0 38px}
+  .hero .statement{font-family:var(--disp);font-weight:400;font-size:clamp(20px,2.3vw,30px);line-height:1.05;letter-spacing:.03em;text-transform:uppercase;max-width:16ch}
+  .hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:var(--rad);text-decoration:none;font-family:var(--mono);font-weight:500;font-size:13px;letter-spacing:.08em;text-transform:uppercase;transition:transform .15s,background .2s,color .2s;white-space:nowrap}
+  .btn-dark{background:var(--ink);color:var(--paper)}
+  .btn-dark:hover{background:var(--accent);transform:translateY(-2px)}
+  .btn-line{border:1.5px solid var(--ink);color:var(--ink)}
+  .btn-line:hover{background:var(--ink);color:var(--paper);transform:translateY(-2px)}
+  .hero-img{width:100%;aspect-ratio:16/7;margin-top:4px}
+
+  .press{padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .press .inner{display:flex;align-items:center;gap:10px 40px;flex-wrap:wrap;justify-content:center}
+  .press .logo{font-family:var(--disp);font-weight:400;font-size:clamp(15px,1.9vw,21px);opacity:.85;letter-spacing:.01em;text-transform:uppercase}
+
+  .stats .grid{display:grid;grid-template-columns:repeat(4,1fr)}
+  .stat{padding:6px 26px 6px 0}
+  .stat + .stat{border-left:1px solid var(--line);padding-left:26px}
+  .stat .num{font-family:var(--disp);font-weight:var(--dw);font-size:clamp(42px,6vw,92px);letter-spacing:.01em;line-height:.86}
+  .stat .num em{font-style:normal;color:var(--accent)}
+  .stat .lbl{margin-top:14px;font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.06em;color:var(--muted);line-height:1.45;text-transform:uppercase}
+  @media(max-width:820px){.stats .grid{grid-template-columns:repeat(2,1fr);gap:34px 0}
+    .stat + .stat{border-left:none;padding-left:0}.stat:nth-child(even){border-left:1px solid var(--line);padding-left:26px}}
+
+  .kicker{display:flex;align-items:baseline;gap:18px;margin-bottom:40px;border-top:2px solid var(--ink);padding-top:20px}
+  .kicker .no{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--accent);letter-spacing:.1em}
+  .kicker h2{font-size:clamp(34px,6.2vw,78px);font-weight:var(--dw)}
+
+  .about .grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:clamp(30px,5vw,72px);align-items:start}
+  .about-img{width:100%;aspect-ratio:4/5}
+  .about .lead{font-family:var(--disp);font-weight:400;font-size:clamp(24px,3vw,40px);line-height:1.02;letter-spacing:.03em;text-transform:uppercase;margin-bottom:30px}
+  .about p{font-size:17px;color:#33312D;margin-bottom:18px;max-width:58ch}
+  @media(max-width:820px){.about .grid{grid-template-columns:1fr;gap:34px}.about-img{max-width:420px}}
+
+  .ventures{background:var(--white)}
+  .vrow{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,60px);align-items:center;padding:clamp(34px,5vw,60px) 0;border-top:1px solid var(--line)}
+  .vrow:last-child{border-bottom:1px solid var(--line)}
+  .vrow .vimg{width:100%;aspect-ratio:5/4}
+  .vrow.flip .vtext{order:2}.vrow.flip .vimg{order:1}
+  .vtext .vno{font-family:var(--mono);font-weight:500;font-size:13px;color:var(--accent);letter-spacing:.1em}
+  .vtext .vtag{display:block;margin:14px 0 10px;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .vtext h3{font-size:clamp(32px,4.6vw,54px);font-weight:var(--dw);margin-bottom:16px}
+  .vtext p{font-size:16.5px;color:#33312D;max-width:46ch}
+  @media(max-width:780px){.vrow{grid-template-columns:1fr;gap:20px}.vrow .vimg{order:1}.vrow .vtext{order:2}.vrow.flip .vtext{order:2}.vrow.flip .vimg{order:1}}
+
+  .speaking .top{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,5vw,64px);align-items:end;margin-bottom:44px}
+  .speaking .top h2{font-size:clamp(36px,6.6vw,82px);font-weight:var(--dw)}
+  .speaking .top p{font-size:17.5px;color:#33312D;max-width:44ch}
+  .sp-img{width:100%;aspect-ratio:21/8;margin-bottom:0}
+  .topics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:0}
+  .topic{padding:28px 26px 8px 0}
+  .topic + .topic{border-left:1px solid var(--line);padding-left:26px}
+  .topic .tno{font-family:var(--mono);font-weight:500;color:var(--accent);font-size:13px;letter-spacing:.1em}
+  .topic h4{font-size:clamp(21px,2.5vw,28px);font-weight:var(--dw);margin:14px 0 10px;line-height:1.0}
+  .topic p{font-size:15px;color:var(--muted)}
+  @media(max-width:780px){.speaking .top{grid-template-columns:1fr;gap:20px}.topics{grid-template-columns:1fr}
+    .topic{padding:22px 0}.topic + .topic{border-left:none;padding-left:0;border-top:1px solid var(--line)}}
+
+  .contact{background:var(--ink);color:var(--paper);text-align:center}
+  .contact .mono{color:#9A968C}
+  .contact h2{font-size:clamp(44px,9vw,118px);font-weight:var(--dw);margin:20px 0 10px}
+  .contact h2 em{font-style:normal;font-weight:var(--dw);color:var(--accentText)}
+  .contact p{font-size:18px;color:#C9C4B8;max-width:46ch;margin:16px auto 34px}
+  .contact .btn-dark{background:var(--paper);color:var(--ink)}
+  .contact .btn-dark:hover{background:var(--accent);color:#fff}
+  .contact .socials{display:flex;gap:10px;justify-content:center;margin-top:42px;flex-wrap:wrap}
+  .contact .socials a{font-family:var(--mono);text-decoration:none;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#B9B4A8;padding:0 10px;transition:color .2s}
+  .contact .socials a:hover{color:var(--paper)}
+
+  footer{background:var(--ink);color:#8B877E;text-align:center;padding:0 0 40px}
+  footer .rule{height:1px;background:rgba(255,255,255,.12);max-width:1300px;margin:0 auto 24px}
+  footer p{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
+
+  /* PHOTO SLOTS: to add a photo, put the file in an images/ folder next to this file,
+     then on the matching .ph element add class "has-img" and style="background-image:url('images/your-photo.jpg')". */
+  .ph.has-img{background:#e9e6df center/cover no-repeat}
+  .ph.has-img::before,.ph.has-img::after{display:none}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<!--
+  ============================================================
+  NICOLE CARDOZA — one-page site (identity: Forum)
+  TO FINALISE:
+  1. CONTACT EMAIL: set to hello@reclamation.ventures (change here if it ever moves).
+  2. PHOTOS: create an /images/ folder beside this file. For each grey slot below,
+     add  class="has-img"  and  style="background-image:url('images/NAME.jpg')".
+     Suggested files & crops:
+       hero.jpg      ~1600x700  (wide)      about.jpg  ~900x1120 (tall portrait)
+       venture1..4   ~1000x800  (landscape) speaking.jpg ~1900x720 (very wide)
+  3. NEWSLETTER link is wired to your Beehiiv ("Reimagined") signup.
+  ============================================================
+-->
+
+<a class="skip" href="#about">Skip to content</a>
+<nav aria-label="Primary"><div class="inner">
+  <div class="brand">Nicole Cardoza<b>.</b></div>
+  <ul><li><a class="lnk" href="#about">About</a></li><li><a class="lnk" href="#ventures">Ventures</a></li><li><a class="lnk" href="#speaking">Speaking</a></li><li><a class="cta" href="mailto:hello@reclamation.ventures">Get in touch</a></li></ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="mono">Founder — Speaker — Author — Magician</span>
+  <h1>Nicole<span class="l2">Cardoza</span></h1>
+  <div class="sub">
+    <div class="statement">Reimagining how we live, work &amp; stay well.</div>
+    <div class="actions"><a class="btn btn-dark" href="mailto:hello@reclamation.ventures">Work with me →</a><a class="btn btn-line" href="#ventures">See the work</a></div>
+  </div>
+  <div class="ph hero-img reveal" data-label="Hero photo — wide landscape"></div>
+</div></header>
+
+<div class="press"><div class="inner">
+  <span class="mono">As featured in</span>
+  <span class="logo">Forbes</span><span class="logo">Fast Company</span><span class="logo">TODAY</span><span class="logo">SELF</span><span class="logo">Well+Good</span><span class="logo">Yoga Journal</span>
+</div></div>
+
+<section class="stats"><div class="wrap"><div class="grid">
+  <div class="stat reveal"><div class="num">300K<em>+</em></div><div class="lbl">Anti-Racism Daily subscribers</div></div>
+  <div class="stat reveal"><div class="num">$2M<em>+</em></div><div class="lbl">Raised for equity work</div></div>
+  <div class="stat reveal"><div class="num">$600K<em>+</em></div><div class="lbl">Granted to wellness innovators</div></div>
+  <div class="stat reveal"><div class="num">2017</div><div class="lbl">Forbes 30 Under 30</div></div>
+</div></div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <div class="kicker reveal"><span class="no">(01)</span><h2>About</h2></div>
+  <div class="grid">
+    <div class="ph about-img reveal" data-label="Portrait — tall"></div>
+    <div class="reveal">
+      <p class="lead">I build ventures, tell stories &amp; make a little magic at the intersection of equity, wellness &amp; possibility.</p>
+      <p>Nicole Cardoza is a founder, speaker, author, and magician. She builds ventures and media that make wellness and opportunity reach the people usually left out of them.</p>
+      <p>She founded Yoga Foster to bring mindfulness to classrooms, launched Anti-Racism Daily into a media platform of 300,000+ readers, and started Reclamation Ventures to grant capital to wellness innovators from underestimated backgrounds. Along the way she's lectured at MIT, Harvard, and Stanford, and led equity work for teams at Lululemon, Adidas, and DonorsChoose.</p>
+      <p>The magic is not a metaphor. Performing as @blackgirlmagician, she uses illusion to tell the untold history of Black and female magicians — and to remind audiences that the impossible is often just the unpracticed. She lives and works in Easton, Pennsylvania.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="ventures" id="ventures"><div class="wrap">
+  <div class="kicker reveal"><span class="no">(02)</span><h2>Things I've built</h2></div>
+  <div class="vrow reveal"><div class="vtext"><span class="vno">01</span><span class="vtag">Venture studio &amp; fund</span><h3>Reclamation Ventures</h3><p>A studio and grant fund backing wellness innovators from underestimated communities — more than $600K distributed as non-equity grants.</p></div><div class="ph vimg" data-label="Photo"></div></div>
+  <div class="vrow flip reveal"><div class="vtext"><span class="vno">02</span><span class="vtag">Media platform</span><h3>Anti-Racism Daily</h3><p>Daily writing that grew to 300,000+ subscribers and raised over $2M, turning current events into everyday action.</p></div><div class="ph vimg" data-label="Photo"></div></div>
+  <div class="vrow reveal"><div class="vtext"><span class="vno">03</span><span class="vtag">Nonprofit</span><h3>Yoga Foster</h3><p>Bringing yoga and mindfulness tools to K–12 classrooms and the educators who need them most.</p></div><div class="ph vimg" data-label="Photo"></div></div>
+  <div class="vrow flip reveal"><div class="vtext"><span class="vno">04</span><span class="vtag">Literary initiative</span><h3>Banned Books Book Club</h3><p>Celebrating censored literature and defending the freedom to read what we choose.</p></div><div class="ph vimg" data-label="Photo"></div></div>
+</div></section>
+
+<section class="speaking" id="speaking"><div class="wrap">
+  <div class="kicker reveal"><span class="no">(03)</span><h2>Speaking</h2></div>
+  <div class="top">
+    <h2 class="reveal">On stages, in boardrooms, at the front of the room.</h2>
+    <div class="reveal"><p>Keynotes and workshops that blend strategy, storytelling, and a little sleight of hand — for conferences, universities, and Fortune 500 teams.</p><div style="margin-top:22px"><a class="btn btn-dark" href="mailto:hello@reclamation.ventures?subject=Speaking%20inquiry">Book Nicole to speak →</a></div></div>
+  </div>
+  <div class="ph sp-img reveal" data-label="On-stage photo — wide"></div>
+  <div class="topics">
+    <div class="topic reveal"><span class="tno">01</span><h4>Closing the Wellness Gap</h4><p>Who the $4.2 trillion wellness industry leaves behind — and how to build for them.</p></div>
+    <div class="topic reveal"><span class="tno">02</span><h4>Reclaiming Your Voice</h4><p>A five-step model for turning conflict into collaboration.</p></div>
+    <div class="topic reveal"><span class="tno">03</span><h4>Effective Social Change</h4><p>Building real partnerships and measuring the impact that follows.</p></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <span class="mono">Let's talk</span>
+  <h2>Let's make something <em>impossible.</em></h2>
+  <p>Speaking, consulting, collaborations, or a good old-fashioned hello — the door's open.</p>
+  <a class="btn btn-dark" href="mailto:hello@reclamation.ventures">hello@reclamation.ventures</a>
+  <div class="socials"><a href="https://www.instagram.com/blackgirlmagician" target="_blank" rel="noopener">Instagram ↗</a><a href="https://www.linkedin.com/in/nicolecardoza" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.tiktok.com/@blackgirlmagician" target="_blank" rel="noopener">TikTok ↗</a><a href="https://embeds.beehiiv.com/325d9a6a-7baa-4f33-a8b6-ce553a480b6a" target="_blank" rel="noopener">Newsletter ↗</a></div>
+</div></section>
+
+<footer><div class="rule"></div><p>© <span id="yr"></span> Nicole Cardoza — Easton, PA</p></footer>
+<script>
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3*70)+'ms';io.observe(el)});
+</script>
+</body></html>
