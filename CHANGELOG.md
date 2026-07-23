@@ -4,6 +4,9 @@ A plain-English log of updates to the site. The authoritative technical record i
 git commit history (`git log`, or the "commits" tab on GitHub) — this file is the
 readable summary. Newest entries on top.
 
+## 2026-07-23 — v1.1 · Header typeface
+- Switched the header/display font from Forum (serif) to **Hanken Grotesk** (sans-serif) for a cleaner, premium feel closer to the Lululemon reference. Body (Inter) and monospaced labels unchanged.
+
 ## 2026-07-23 — v1.0 · Launch
 - Rebuilt the site from scratch to replace the old Squarespace page.
 - Brand identity: **Forum** display type, vermilion (#E5432A) accent, monospaced labels, stark white layout.
