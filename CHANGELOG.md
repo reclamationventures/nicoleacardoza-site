@@ -4,6 +4,11 @@ A plain-English log of updates to the site. The authoritative technical record i
 git commit history (`git log`, or the "commits" tab on GitHub) — this file is the
 readable summary. Newest entries on top.
 
+## 2026-07-23 — v2.0 · Homepage restructure
+- Rebuilt the homepage around role-based sections: **About**, **Magician** (photo + venues + read more), **Author** (Reimagined newsletter card + book card), **Facilitator** (bio + client logos), **Speaker** (paragraph + logos + booking link), **Press & PR** (featured logos, Nike/Netflix campaign cards, impact stats), and **Contact** (email + working form).
+- Added a Formspree-ready contact form, per-section "read/learn more" links, and client/venue logo rows.
+- Flagged placeholders for photos, book details, venue/client logos, and campaign specifics.
+
 ## 2026-07-23 — v1.1 · Header typeface
 - Switched the header/display font from Forum (serif) to **Hanken Grotesk** (sans-serif) for a cleaner, premium feel closer to the Lululemon reference. Body (Inter) and monospaced labels unchanged.
 
